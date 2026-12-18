@@ -1,6 +1,4 @@
-body{
- background-color:white;}
-
-#savourez{
- font-size:55px;
+/* Styles spécifiques legacy — à vider lors du découpage de App.jsx (niveaux 3-4) */
+#savourez {
+  font-size: 55px;
 }

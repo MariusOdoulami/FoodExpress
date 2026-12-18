@@ -1,1 +1,70 @@
 @import 'tailwindcss';
+
+@theme {
+  /* Couleurs de marque */
+  --color-brand-50: #fff4ed;
+  --color-brand-100: #ffe6d5;
+  --color-brand-200: #fec9aa;
+  --color-brand-300: #fda374;
+  --color-brand-400: #fb713c;
+  --color-brand-500: #f15a24;
+  --color-brand-600: #dd4a17;
+  --color-brand-700: #b83b12;
+  --color-brand-800: #923012;
+  --color-brand-900: #762a12;
+  --color-brand-950: #401206;
+
+  /* Vert (badges « Nouveau », boutons d'action) */
+  --color-success-50: #ecfdf3;
+  --color-success-100: #d1fae5;
+  --color-success-200: #a7f3d0;
+  --color-success-500: #22a55b;
+  --color-success-600: #1b8a4a;
+  --color-success-700: #156c3a;
+  --color-success-900: #0d3f22;
+
+  /* Typographie */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Rayons */
+  --radius-card: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* Ombres */
+  --shadow-soft: 0 12px 32px -12px rgb(15 23 42 / 0.18);
+  --shadow-card: 0 8px 24px -10px rgb(15 23 42 / 0.12);
+  --shadow-pill: 0 10px 24px -8px rgb(241 90 36 / 0.45);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: var(--color-slate-800);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-500);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-100);
+    color: var(--color-brand-900);
+  }
+}
