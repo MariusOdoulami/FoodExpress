@@ -1,6 +1,6 @@
 # FoodExpress
 
-Application web de commande et de livraison de repas rapide : catalogue de plats, panier, paiement en ligne, suivi des commandes et espace d'administration.
+Application web de commande et de livraison de repas rapide : catalogue de plats, panier, paiement mobile (Mobile Money), suivi des commandes et espace d'administration.
 
 > État actuel : **Phase 0 terminée** — dépôt Git initialisé, fichiers de base en place. Le front est encore en cours de structuration (voir la feuille de route ci-dessous).
 
@@ -16,7 +16,7 @@ Application web de commande et de livraison de repas rapide : catalogue de plats
 |---|---|
 | Front-end | React 19, Vite 8, Tailwind CSS 4, React Router 7 |
 | Back-end (à venir) | PHP 8.2+, PDO, MySQL |
-| Paiement (à venir) | Stripe (mode test) |
+| Paiement (à venir) | Mobile Money (Orange Money, MTN MoMo, Moov Money, Wave…) via agrégateur |
 | Qualité | ESLint, React Compiler, Vitest, PHPUnit, Playwright, GitHub Actions |
 
 ## Prérequis
@@ -85,7 +85,7 @@ FoodExpress/
 | 3 | Panier & tunnel de commande avec données mock | ⏳ À venir |
 | 4 | Backend PHP + MySQL : API REST, schéma, authentification | ⏳ À venir |
 | 5 | Authentification & espace client (compte, historique commandes) | ⏳ À venir |
-| 6 | Paiement Stripe (test) + emails transactionnels | ⏳ À venir |
+| 6 | Paiement mobile (Mobile Money via agrégateur) + emails transactionnels | ⏳ À venir |
 | 7 | Dashboard admin : CRUD produits, gestion commandes, statistiques | ⏳ À venir |
 | 8 | Sécurité, tests automatisés et intégration continue | ⏳ À venir |
 | 9 | Déploiement, documentation finale, release `v1.0.0` | ⏳ À venir |
