@@ -2,7 +2,7 @@
 
 Application web de commande et de livraison de repas rapide : catalogue de plats, panier, paiement mobile Kkiapay (Moov Money, MTN MoMo, Celtiis — Bénin), suivi des commandes et espace d'administration.
 
-> État actuel : **Phase 0 terminée** — dépôt Git initialisé, fichiers de base en place. Le front est encore en cours de structuration (voir la feuille de route ci-dessous).
+> Projet en cours de développement — le front-end est en cours de structuration.
 
 ## Aperçu des maquettes
 
@@ -74,21 +74,6 @@ FoodExpress/
 ├── vite.config.js
 └── LICENSE
 ```
-
-## Feuille de route
-
-| Phase | Contenu | Statut |
-|---|---|---|
-| 0 | Git & GitHub : dépôt, `.gitignore`, licence, README | ✅ Terminée |
-| 1 | Structuration du front : pages, routes, composants, responsive | ⏳ À venir |
-| 2 | Pages publiques fidèles aux maquettes (Accueil, Menu, Détail, Contact, 404) | ⏳ À venir |
-| 3 | Panier & tunnel de commande avec données mock | ⏳ À venir |
-| 4 | Backend PHP + MySQL : API REST, schéma, authentification | ⏳ À venir |
-| 5 | Authentification & espace client (compte, historique commandes) | ⏳ À venir |
-| 6 | Paiement mobile Kkiapay (Moov Money, MTN MoMo, Celtiis — Bénin) + emails transactionnels | ⏳ À venir |
-| 7 | Dashboard admin : CRUD produits, gestion commandes, statistiques | ⏳ À venir |
-| 8 | Sécurité, tests automatisés et intégration continue | ⏳ À venir |
-| 9 | Déploiement, documentation finale, release `v1.0.0` | ⏳ À venir |
 
 ## Conventions Git
 
