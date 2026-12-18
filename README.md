@@ -23,7 +23,7 @@ Application web de commande et de livraison de repas rapide : catalogue de plats
 
 - [Node.js](https://nodejs.org/) 20 ou supérieur (testé avec Node 26) et npm
 - [Git](https://git-scm.com/)
-- PHP 8.2+ et MySQL (à partir de la Phase 4)
+- PHP 8.2+ et MySQL (pour le back-end à venir)
 
 ## Installation et lancement
 
@@ -57,15 +57,22 @@ L'application est disponible par défaut sur `http://localhost:5173`.
 
 ```text
 FoodExpress/
-├── Maquette/           # Maquettes de référence (accueil, paiement)
-├── public/             # Fichiers statiques servis à la racine
+├── Maquette/               # Maquettes de référence (accueil, paiement)
+├── public/                 # Fichiers statiques servis à la racine (favicon)
 ├── src/
-│   ├── assets/         # Images importées par le code
-│   ├── App.jsx         # Composants de la page d'accueil (à découper)
-│   ├── App.css         # Styles applicatifs
-│   ├── index.css       # Import Tailwind CSS
-│   └── main.jsx        # Point d'entrée React + BrowserRouter
-├── .env.example        # Exemple de variables d'environnement
+│   ├── assets/             # Images locales (héros, engagement, plats)
+│   │   └── dishes/         # Photos des plats
+│   ├── components/
+│   │   ├── layout/         # Layout, Header, Footer, Container, ScrollToTop
+│   │   ├── product/        # ProductCard
+│   │   └── ui/             # Button, Badge, Icon, PageHeader
+│   ├── data/               # Données mock : plats, catégories, zones de livraison, navigation, restaurant
+│   ├── pages/              # Home, Menu, Cart, Checkout, Login, About, Contact, Legal, NotFound
+│   ├── utils/              # formatPrice (formatage FCFA)
+│   ├── App.jsx             # Routeur principal (React Router)
+│   ├── index.css           # Tailwind CSS v4 + design tokens (couleurs, polices, ombres)
+│   └── main.jsx            # Point d'entrée React + BrowserRouter
+├── .env.example            # Exemple de variables d'environnement (VITE_API_URL)
 ├── .editorconfig
 ├── .gitattributes
 ├── .gitignore
@@ -74,6 +81,26 @@ FoodExpress/
 ├── vite.config.js
 └── LICENSE
 ```
+
+### Pages disponibles
+
+| Route | Page |
+|---|---|
+| `/` | Accueil (hero, plats populaires filtrables, engagement) |
+| `/menu` | Menu |
+| `/panier` | Panier |
+| `/paiement` | Paiement sécurisé |
+| `/connexion` | Connexion |
+| `/a-propos` | À propos |
+| `/contact` | Contact |
+| `/mentions-legales` | Mentions légales |
+| `*` | Page 404 |
+
+### Devise et livraison
+
+- Les prix sont exprimés en **FCFA (XOF)**.
+- Les frais de livraison dépendent de la **zone de destination** (Cotonou et Abomey-Calavi pour le moment) et sont définis dans `src/data/delivery.js`.
+- Le paiement mobile prévu est **Kkiapay** (Moov Money, MTN MoMo, Celtiis).
 
 ## Conventions Git
 
