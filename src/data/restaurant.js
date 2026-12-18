@@ -1,7 +1,7 @@
 export const restaurant = {
   name: 'FoodExpress',
   tagline: 'La meilleure façon de satisfaire vos envies, livrée rapidement et avec le sourire.',
-  deliveryBadge: 'Livraison en 30 min',
+  deliveryBadge: 'Livraison propre et rapide',
   heroTitle: {
     lead: 'Savourez la',
     highlight: 'rapidité',
