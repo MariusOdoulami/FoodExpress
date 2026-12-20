@@ -4,6 +4,12 @@ import saladeCesar from '../assets/dishes/salade-cesar.jpg'
 import spicyCrispyChicken from '../assets/dishes/spicy-crispy-chicken.jpg'
 import pizzaTruffe from '../assets/dishes/pizza-truffe.jpg'
 import bowlSaumon from '../assets/dishes/bowl-saumon.jpg'
+import doubleCheeseDeluxe from '../assets/dishes/double-cheese-deluxe.jpg'
+import chickenGrilledBurger from '../assets/dishes/chicken-grilled-burger.jpg'
+import pizzaQuatreFromages from '../assets/dishes/pizza-quatre-fromages.jpg'
+import pizzaReine from '../assets/dishes/pizza-reine.jpg'
+import buddhaBowl from '../assets/dishes/buddha-bowl.jpg'
+import saladeChevreChaud from '../assets/dishes/salade-chevre-chaud.jpg'
 
 /**
  * Catalogue mock des plats (sera remplacé par l'API en Phase 4).
@@ -81,6 +87,78 @@ export const products = [
     badge: null,
     image: bowlSaumon,
     popular: true,
+  },
+  {
+    id: 7,
+    slug: 'double-cheese-deluxe',
+    name: 'Double Cheese Deluxe',
+    description:
+      'Double steak de bœuf, double cheddar fondu, bacon croustillant, oignons caramélisés et sauce barbecue fumée.',
+    price: 10000,
+    category: 'burgers',
+    badge: 'Populaire',
+    image: doubleCheeseDeluxe,
+    popular: true,
+  },
+  {
+    id: 8,
+    slug: 'burger-poulet-grille',
+    name: 'Burger Poulet Grillé',
+    description:
+      'Filet de poulet grillé mariné, avocat, tomates fraîches, roquette et sauce yaourt-citron.',
+    price: 8000,
+    category: 'burgers',
+    badge: 'Nouveau',
+    image: chickenGrilledBurger,
+    popular: false,
+  },
+  {
+    id: 9,
+    slug: 'pizza-quatre-fromages',
+    name: 'Pizza Quatre Fromages',
+    description:
+      'Mozzarella, gorgonzola, parmesan et chèvre frais sur un lit de crème d’ail rôti.',
+    price: 11000,
+    category: 'pizzas',
+    badge: 'Signature',
+    image: pizzaQuatreFromages,
+    popular: true,
+  },
+  {
+    id: 10,
+    slug: 'pizza-reine',
+    name: 'Pizza Reine',
+    description:
+      'Sauce tomate maison, jambon supérieur, champignons de Paris, mozzarella et olives noires.',
+    price: 9500,
+    category: 'pizzas',
+    badge: null,
+    image: pizzaReine,
+    popular: false,
+  },
+  {
+    id: 11,
+    slug: 'buddha-bowl-vegetarien',
+    name: 'Buddha Bowl Végétarien',
+    description:
+      'Quinoa, pois chiches rôtis aux épices douces, avocat, légumes croquants et sauce tahini-citron.',
+    price: 9500,
+    category: 'salades',
+    badge: 'Nouveau',
+    image: buddhaBowl,
+    popular: false,
+  },
+  {
+    id: 12,
+    slug: 'salade-chevre-chaud-miel',
+    name: 'Salade Chèvre Chaud & Miel',
+    description:
+      'Mesclun, toasts de chèvre chaud, noix torréfiées, poires fondantes et vinaigrette au miel.',
+    price: 9000,
+    category: 'salades',
+    badge: null,
+    image: saladeChevreChaud,
+    popular: false,
   },
 ]
 

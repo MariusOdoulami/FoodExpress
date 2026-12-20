@@ -95,6 +95,12 @@ const icons = {
     </>
   ),
   check: <path d="m5 12 4.5 4.5L19 7" />,
+  search: (
+    <>
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.5-3.5" />
+    </>
+  ),
 }
 
 /**
