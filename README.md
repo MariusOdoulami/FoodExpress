@@ -4,12 +4,6 @@ Application web de commande et de livraison de repas rapide : catalogue de plats
 
 > Projet en cours de développement — le front-end est en cours de structuration.
 
-## Aperçu des maquettes
-
-| Accueil | Paiement |
-|---|---|
-| ![Maquette de la page d'accueil](Maquette/acceuil.png) | ![Maquette de la page de paiement](Maquette/payment.png) |
-
 ## Stack technique
 
 | Couche | Technologie |
@@ -57,7 +51,6 @@ L'application est disponible par défaut sur `http://localhost:5173`.
 
 ```text
 FoodExpress/
-├── Maquette/               # Maquettes de référence (accueil, paiement)
 ├── public/                 # Fichiers statiques servis à la racine (favicon)
 ├── src/
 │   ├── assets/             # Images locales (héros, engagement, plats)
