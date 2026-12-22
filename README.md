@@ -61,7 +61,7 @@ FoodExpress/
 │   │   └── ui/             # Button, Badge, Icon, PageHeader, QuantityStepper
 │   ├── data/               # Données mock : plats, catégories, zones de livraison, navigation, restaurant
 │   ├── pages/              # Home, Menu, ProductDetail, Cart, Checkout, Login, About, Contact, Legal, NotFound
-│   ├── utils/              # formatPrice (FCFA), normalizeText (recherche)
+│   ├── utils/              # formatPrice (FCFA), normalizeText (recherche), validation
 │   ├── App.jsx             # Routeur principal (React Router)
 │   ├── index.css           # Tailwind CSS v4 + design tokens (couleurs, polices, ombres)
 │   └── main.jsx            # Point d'entrée React + BrowserRouter
