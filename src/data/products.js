@@ -165,3 +165,10 @@ export const products = [
 export function getProductBySlug(slug) {
   return products.find((product) => product.slug === slug)
 }
+
+export function getRelatedProducts(product, limit = 3) {
+  if (!product) return []
+  return products
+    .filter((item) => item.category === product.category && item.id !== product.id)
+    .slice(0, limit)
+}

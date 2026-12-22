@@ -58,10 +58,10 @@ FoodExpress/
 │   ├── components/
 │   │   ├── layout/         # Layout, Header, Footer, Container, ScrollToTop
 │   │   ├── product/        # ProductCard
-│   │   └── ui/             # Button, Badge, Icon, PageHeader
+│   │   └── ui/             # Button, Badge, Icon, PageHeader, QuantityStepper
 │   ├── data/               # Données mock : plats, catégories, zones de livraison, navigation, restaurant
-│   ├── pages/              # Home, Menu, Cart, Checkout, Login, About, Contact, Legal, NotFound
-│   ├── utils/              # formatPrice (formatage FCFA)
+│   ├── pages/              # Home, Menu, ProductDetail, Cart, Checkout, Login, About, Contact, Legal, NotFound
+│   ├── utils/              # formatPrice (FCFA), normalizeText (recherche)
 │   ├── App.jsx             # Routeur principal (React Router)
 │   ├── index.css           # Tailwind CSS v4 + design tokens (couleurs, polices, ombres)
 │   └── main.jsx            # Point d'entrée React + BrowserRouter
@@ -81,6 +81,7 @@ FoodExpress/
 |---|---|
 | `/` | Accueil (hero, plats populaires filtrables, engagement) |
 | `/menu` | Menu |
+| `/plat/:slug` | Détail d'un plat (quantité, plats similaires) |
 | `/panier` | Panier |
 | `/paiement` | Paiement sécurisé |
 | `/connexion` | Connexion |
